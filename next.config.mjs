@@ -1,4 +1,10 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {};
+// next.config.mjs
 
-export default nextConfig;
+export default {
+  images: {
+    domains: ['res.cloudinary.com'],
+    unoptimized: true,
+  },
+  output: 'export',
+  trailingSlash: true,
+};
